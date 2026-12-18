@@ -2,7 +2,7 @@
   "driver_addition_rows": 7,
   "driver_hash_rows": 2244,
   "driver_upstream_rows": 2237,
-  "drivers_sha256": "bfb5b2de8610d107dbff6819fd761317d7dce19dac73acc68a6947345905f00f",
+  "drivers_sha256": "8d6725924a83d8ce352b393b968bc6b38757e5473d20821f0f0327f2bf028812",
   "drivers_url": "https://www.loldrivers.io/api/drivers.json",
   "loldrivers_csv_sha256": "0dc100b9ffa01cf052b1b3415459f741eab5c6bc2229133d39bf7ea0f2c3cbee",
   "lolrmm_csv_sha256": "49513149e65f1c39b462b78e3d0ee50e8a74f8103019f53974f365d7840435ed",
